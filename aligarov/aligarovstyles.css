@@ -3,3 +3,9 @@ h1 {color: #ffae00; font-family: Impact, fantasy; background-image: url(../media
 h2 {color: #ffcc00; background-image: url(../media/stardust2.jpg); -webkit-text-stroke: 1px blue;}
 h3 {color: #fff48f}
 a:hover {color: seagreen;}
+.star {
+    background-image: url("../media/Savoie.webp");
+    width: 24px;
+    height: 24px;
+    display: inline-block;
+  }
