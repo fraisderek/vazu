@@ -11,6 +11,6 @@ a:hover {color: seagreen;}
   }
   div.p { 
     margin: 30px; 
-    background-color:rgba(198, 176, 255, 0.6); 
+    border-color:rgba(198, 176, 255, 0.6); 
     border: 1px blue;
   }
