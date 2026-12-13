@@ -1,0 +1,13 @@
+<!doctype html>
+<html>
+<head>
+
+</head>
+<body>
+
+<h1>Hazu</h1>
+<p>Coucou, je suis Vaille Line. C'est mon pseudo mais c'est parce que j'ai pas trop envie de donner mon vrai prénom car je vais écrire des dingueries et j'ai pas envie d'être obligé de m'auto-censurer par peur que les mots soient ratachés à ma personne. Pour l'instant ma partie est très rustique mais je vais petit à petit apprendre à développer mes compétences. </p>
+
+</body>
+
+</html>
