@@ -9,8 +9,9 @@ a:hover {color: seagreen;}
     height: 24px;
     display: inline-block;
   }
-  div.p { 
+  div{ 
     margin: 30px; 
     border-color:rgba(198, 176, 255, 0.6); 
     border: 30px;
   }
+  p{}
