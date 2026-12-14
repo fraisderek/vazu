@@ -1,4 +1,4 @@
-function playMusic(){
-  var music = new Audio('../media/noir-clair.mp3');
+function playMusic(nom){
+  var music = new Audio(nom);
   music.play();
   }
